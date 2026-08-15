@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+google-genai
+langchain
+langchain-postgres
+psycopg[binary]
+python-dotenv
+python-multipart
